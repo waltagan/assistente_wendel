@@ -1,0 +1,27 @@
+# Credenciais e segredos — NUNCA commitar
+# settings.json contém tokens e MCPs — não commitar após preencher com credenciais reais
+.claude/settings.local.json
+.claude/credentials/
+.env
+.env.local
+.env.production
+client_secret_*.json
+
+# Banco local — contém dados pessoais
+dados/assistente.sqlite
+dados/assistente.sqlite-shm
+dados/assistente.sqlite-wal
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Temporários
+*.tmp
+*.swp
+*.bak

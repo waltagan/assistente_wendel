@@ -1,0 +1,62 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(date *)",
+      "Bash(sqlite3 *)",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(/usr/bin/python3 *)",
+      "Bash(/opt/homebrew/bin/python3 *)",
+      "Bash(node *)",
+      "Bash(git *)",
+      "Bash(gh *)",
+      "Bash(pip3 *)",
+      "Bash(sed *)",
+      "Bash(awk *)",
+      "Bash(touch *)",
+      "Bash(chmod *)",
+      "Bash(echo *)",
+      "Bash(/opt/homebrew/bin/*)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(sort *)",
+      "Bash(jq *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "Read(*)"
+    ],
+    "deny": [
+      "Bash(rm *)",
+      "Bash(rm)",
+      "Bash(rmdir *)"
+    ]
+  },
+  "model": "claude-sonnet-4-6",
+  "mcpServers": {
+    "github": {
+      "command": "/opt/homebrew/bin/npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "PREENCHER_APOS_BOOT"
+      }
+    },
+    "google-workspace": {
+      "command": "/opt/homebrew/bin/npx",
+      "args": ["-y", "@aaronsb/google-workspace-mcp"],
+      "env": {
+        "GOOGLE_CLIENT_ID": "PREENCHER_APOS_BOOT",
+        "GOOGLE_CLIENT_SECRET": "PREENCHER_APOS_BOOT"
+      }
+    }
+  }
+}
